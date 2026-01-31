@@ -112,9 +112,10 @@ If you want to start fresh:
 ---
 
 
-## 📄 License
+##  License
 
 MIT License 
 
 
 **Built for interview‑ready demos and internship portfolios.** 
+
