@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TaskFlow</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cabinet+Grotesk:wght@400;500;600;700&family=Fira+Code:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="ambient"></div>
+    <div id="loginScreen">
+      <header class="hero">
+        <div class="hero__content">
+          <p class="eyebrow">Role-Based Collaboration Suite</p>
+          <h1>TaskFlow</h1>
+          <p class="subtitle">
+            A task management system with strict role separation and live project tracking.
+          </p>
+        </div>
+        <div class="hero__card">
+          <h2>Quick Login</h2>
+          <p>Pick a role and dive into the workflow demo.</p>
+          <div class="login-grid" id="quickLogin"></div>
+        </div>
+      </header>
+    </div>
+
+    <main class="container hidden" id="appScreen">
+      <section class="section" id="app">
+        <aside class="sidebar">
+          <div class="profile" id="profile"></div>
+          <nav class="nav">
+            <button class="nav__btn is-active" data-view="overview">
+              Overview
+            </button>
+            <button class="nav__btn" data-view="projects">
+              Projects
+            </button>
+            <button class="nav__btn" data-view="tasks">Tasks</button>
+            <button class="nav__btn" data-view="people">People</button>
+          </nav>
+          <button class="ghost" id="logoutBtn">Log out</button>
+        </aside>
+
+        <section class="workspace">
+          <div class="view is-active" id="view-overview">
+            <div class="view__header">
+              <div>
+                <h2>Project Pulse</h2>
+                <p class="muted">Monitor real-time progress across teams.</p>
+              </div>
+              <div class="badge" id="roleBadge"></div>
+            </div>
+            <div class="grid" id="overviewCards"></div>
+          </div>
+
+          <div class="view" id="view-projects">
+            <div class="view__header">
+              <div>
+                <h2>Projects</h2>
+                <p class="muted">Create, staff, and assign leadership.</p>
+              </div>
+              <button class="primary" id="newProjectBtn">
+                New Project
+              </button>
+            </div>
+            <div id="projectList" class="list"></div>
+          </div>
+
+          <div class="view" id="view-tasks">
+            <div class="view__header">
+              <div>
+                <h2>Tasks</h2>
+                <p class="muted">Assign and update task progress.</p>
+                <select id="projectFilter" class="project-filter">
+                  <option value="">All Projects</option>
+                </select>
+              </div>
+              <button class="primary" id="newTaskBtn">New Task</button>
+            </div>
+            <div id="taskBoard" class="board"></div>
+          </div>
+
+          <div class="view" id="view-people">
+            <div class="view__header">
+              <div>
+                <h2>People</h2>
+                <p class="muted">Manage team members across projects.</p>
+              </div>
+              <button class="primary" id="newMemberBtn">
+                Add Member
+              </button>
+            </div>
+            <div id="peopleList" class="list"></div>
+          </div>
+        </section>
+      </section>
+    </main>
+
+    <div class="modal" id="modal">
+      <div class="modal__content" id="modalContent"></div>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
