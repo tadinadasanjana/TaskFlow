@@ -1,6 +1,6 @@
 # TaskFlow – Role‑Based Task Management System
 
-A lightweight, interview‑ready task management web app with strict role separation and real‑time project tracking.
+A task management web app with strict role separation and real‑time project tracking.
 
 ---
 
@@ -118,4 +118,5 @@ MIT License
 
 
 **Built for interview‑ready demos and internship portfolios.** 
+
 
